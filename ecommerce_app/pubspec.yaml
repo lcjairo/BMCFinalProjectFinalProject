@@ -40,6 +40,7 @@ dependencies:
   cloud_firestore: ^6.1.0
   provider: ^6.1.5+1
   intl: ^0.20.2
+  google_fonts: ^6.3.2
     
 
 
@@ -75,11 +76,11 @@ flutter:
 
 flutter_native_splash:
   color: "#FFFFFF"
-  image: assets/images/logo.png
+  image: assets/images/app_logo.png
 
   android_12:
     color: "#FFFFFF"
-    image: assets/images/logo.png
+    image: assets/images/app_logo.png
 
   web: true
 
